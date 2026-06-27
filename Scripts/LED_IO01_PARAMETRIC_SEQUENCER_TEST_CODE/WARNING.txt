@@ -1,0 +1,5 @@
+WARNING !!!!
+
+The 40 pin connector must be connected to J5 because J8 doesn't have enough pins to handle all the Peripherals of the LED IO-01 Board.
+
+Keep Learning :D
