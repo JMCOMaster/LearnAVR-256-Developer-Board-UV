@@ -1,4 +1,4 @@
-# STK500 Developer Board
+# LearnAVR 256 Developer Board UV
 
 <p align="center">
   <img src="Graphics/PCB_Overview.png" alt="STK500 Developer Board" width="800">
