@@ -6,7 +6,7 @@
 
 ## Overview
 
-The **STK500 Developer Board** is a custom development platform based on the **ATmega2560 microcontroller**, created during the **PCB Design Workflow** course at the School of Electrical and Electronic Engineering (EIEE), Universidad del Valle.
+The **LearnAVR 256 Developer Board UV** is a custom development platform based on the **ATmega2560 microcontroller**, created during the **PCB Design Workflow** course at the School of Electrical and Electronic Engineering (EIEE), Universidad del Valle.
 
 The project was developed by the IEEE Student Branch CAS Technical Chapter with the objective of demonstrating the complete PCB design workflow and encouraging students to create their own custom electronic hardware solutions.
 
