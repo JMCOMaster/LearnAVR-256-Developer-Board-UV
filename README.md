@@ -45,7 +45,7 @@ This repository contains the complete hardware design files, software examples, 
 
 ## Applications
 
-The STK500 Developer Board is suitable for:
+The LearnAVR 256 Developer Board UV is suitable for:
 
 - Embedded Systems Education
 - Robotics
